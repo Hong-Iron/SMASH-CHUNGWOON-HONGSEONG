@@ -1,0 +1,106 @@
+{
+  "code": "CHUNGWOON-HONGSEONG",
+  "title": "SMASH CHUNGWOON HONGSEONG",
+  "school": "청운대",
+  "fullName": "청운대학교",
+  "campusName": "청운대학교 홍성캠퍼스",
+  "tagline": "청운대를 부셔 (시험기간 스트레스 해소)",
+  "description": "청운대학교 홍성캠퍼스를 3D로 부수고 지구 중심까지 파 내려가는 스트레스 해소 게임",
+  "ogAlt": "폭탄이 터지며 무너지는 청운대학교 홍성캠퍼스 3D 화면과 SMASH CHUNGWOON HONGSEONG 제목",
+  "url": "https://smash-univ.app/SMASH-CHUNGWOON-HONGSEONG/",
+  "antipode": "우루과이 앞바다(남대서양)",
+  "osm": {
+    "type": "way",
+    "id": 469595123
+  },
+  "styles": {},
+  "supportKakao": "https://qr.kakaopay.com/FKcOJKyOy1f405462",
+  "supportToss": "supertoss://send?amount=1000&bank=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&accountNo=100123297463&origin=qr",
+  "hub": "https://smash-univ.app/",
+  "kakaoKey": "ff20552a5a51bc1fe0e0ecdecd217f35",
+  "goatcounter": "https://sassafras.goatcounter.com/count",
+  "supabaseUrl": "https://smash-rank.smash-rank.workers.dev",
+  "supabaseKey": "sb_publishable_9RcuLHwCWIpdzjqDvXMtIA_kicFhQ8g",
+  "exclude": [
+    {
+      "at": [
+        36.5803489,
+        126.6599224
+      ],
+      "n": "테니스장 락커룸",
+      "why": "학교 건물 아님 — 혜전대 등 캠퍼스 밖 건물"
+    },
+    {
+      "at": [
+        36.5794372,
+        126.6622886
+      ],
+      "n": "창의관",
+      "why": "학교 건물 아님 — 혜전대 등 캠퍼스 밖 건물"
+    },
+    {
+      "at": [
+        36.5804715,
+        126.6624266
+      ],
+      "n": "청운 건설연구동",
+      "why": "항공사진에 없음 — 숲, 항공사진에 건물 없음"
+    },
+    {
+      "at": [
+        36.5795968,
+        126.6602928
+      ],
+      "n": "",
+      "why": "학교 건물 아님 — 혜전대 등 캠퍼스 밖 건물"
+    },
+    {
+      "at": [
+        36.5798168,
+        126.6621363
+      ],
+      "n": "",
+      "why": "학교 건물 아님 — 혜전대 등 캠퍼스 밖 건물"
+    },
+    {
+      "at": [
+        36.5798254,
+        126.6599508
+      ],
+      "n": "혜전 제2강의동",
+      "why": "학교 건물 아님 — 혜전대 등 캠퍼스 밖 건물"
+    },
+    {
+      "at": [
+        36.5798672,
+        126.6627045
+      ],
+      "n": "혜전 한식실습동",
+      "why": "학교 건물 아님 — 혜전대 등 캠퍼스 밖 건물"
+    },
+    {
+      "at": [
+        36.5797893,
+        126.6619743
+      ],
+      "n": "혜전 청운관",
+      "why": "학교 건물 아님 — 혜전대 등 캠퍼스 밖 건물"
+    },
+    {
+      "at": [
+        36.5799078,
+        126.6611437
+      ],
+      "n": "혜전 협동관",
+      "why": "학교 건물 아님 — 혜전대 등 캠퍼스 밖 건물"
+    },
+    {
+      "at": [
+        36.580118,
+        126.6604418
+      ],
+      "n": "혜전 간호학술관",
+      "why": "학교 건물 아님 — 혜전대 등 캠퍼스 밖 건물"
+    }
+  ]
+}
